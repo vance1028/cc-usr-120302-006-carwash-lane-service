@@ -1,0 +1,77 @@
+{
+  "lanes": {
+    "north": {
+      "vehicles": [
+        "compact",
+        "van"
+      ],
+      "phases": [
+        "rinse",
+        "soap",
+        "finish"
+      ],
+      "resumeAfter": [
+        "rinse",
+        "soap"
+      ]
+    },
+    "east": {
+      "vehicles": [
+        "compact"
+      ],
+      "phases": [
+        "rinse",
+        "finish"
+      ],
+      "resumeAfter": [
+        "rinse"
+      ]
+    },
+    "west": {
+      "vehicles": [
+        "compact",
+        "van"
+      ],
+      "phases": [
+        "rinse",
+        "soap",
+        "finish"
+      ],
+      "resumeAfter": [
+        "rinse"
+      ]
+    }
+  },
+  "orders": {
+    "slot-3": {
+      "vehicle": "car-8",
+      "class": "compact",
+      "phases": [
+        "rinse",
+        "soap",
+        "finish"
+      ],
+      "window": [
+        21000,
+        100000
+      ]
+    },
+    "slot-4": {
+      "vehicle": "van-2",
+      "class": "van",
+      "phases": [
+        "rinse",
+        "finish"
+      ],
+      "window": [
+        105000,
+        155000
+      ]
+    }
+  },
+  "phaseTimesMs": {
+    "rinse": 15000,
+    "soap": 24000,
+    "finish": 18000
+  }
+}

@@ -1,0 +1,8 @@
+{"deliveryId":"d01","receivedAtMs":28200,"frame":{"source":"car-8","boot":"c1","seq":1,"kind":"mode-report","observedAtMs":28000,"payload":{"order":"slot-3","mode":"wash","entered":true}}}
+{"deliveryId":"d02","receivedAtMs":29000,"frame":{"source":"north","boot":"n1","seq":8,"kind":"occupancy","observedAtMs":29000,"payload":{"vehicle":"car-8","gate":"in","guideLocked":false}}}
+{"deliveryId":"d03","receivedAtMs":42700,"frame":{"source":"north","boot":"n1","seq":9,"kind":"occupancy","observedAtMs":40000,"payload":{"vehicle":"car-8","gate":"in","guideLocked":true}}}
+{"deliveryId":"d06","receivedAtMs":70000,"frame":{"source":"car-8","boot":"c1","seq":2,"kind":"mode-report","observedAtMs":67000,"payload":{"order":"slot-3","mode":"wash","entered":false}}}
+{"deliveryId":"d07","receivedAtMs":90000,"frame":{"source":"site","boot":"desk","seq":5,"kind":"arrival","observedAtMs":90000,"payload":{"order":"slot-4","vehicle":"van-2"}}}
+{"deliveryId":"d04","receivedAtMs":95000,"frame":{"source":"north","boot":"n1","seq":10,"kind":"phase-report","observedAtMs":62000,"payload":{"vehicle":"car-8","phase":"rinse","complete":true}}}
+{"deliveryId":"d05","receivedAtMs":96000,"frame":{"source":"north","boot":"n1","seq":11,"kind":"obstruction","observedAtMs":66000,"payload":{"vehicle":"car-8","phase":"soap","stopped":true}}}
+{"deliveryId":"retry-d01","receivedAtMs":101000,"frame":{"source":"car-8","boot":"c1","seq":1,"kind":"mode-report","observedAtMs":28000,"payload":{"order":"slot-3","mode":"wash","entered":true}}}
