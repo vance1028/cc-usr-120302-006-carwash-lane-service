@@ -7,6 +7,9 @@
     "node": ">=22"
   },
   "scripts": {
+    "start": "node src/entry.mjs",
+    "demo": "node scripts/scenario.mjs",
+    "replay": "node scripts/replay-capture.mjs",
     "check": "node tools/inspect-capture.mjs",
     "test": "node --test"
   }
